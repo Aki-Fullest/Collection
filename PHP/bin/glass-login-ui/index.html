@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20264f">
+  <title>Welcome Back — Glass Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <div class="background-wash" aria-hidden="true"></div>
+
+    <section class="login-card" aria-labelledby="login-title">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" role="img">
+          <path d="M35.7 6.5C22.1 8.2 11.5 15.3 10.2 27.1c-.6 5.5 2.4 9.6 7.1 10.3 10.5 1.6 19.4-10.6 18.4-30.9Z" fill="currentColor" opacity=".96"/>
+          <path d="M13.5 35.5 29.7 17.4" fill="none" stroke="#5369a5" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+        </svg>
+      </div>
+
+      <header class="card-heading">
+        <p class="eyebrow">YOUR SPACE, YOUR MOMENT</p>
+        <h1 id="login-title">Welcome Back</h1>
+        <p class="subtitle">Sign in to your account</p>
+      </header>
+
+      <form class="login-form" id="login-form">
+        <label class="field">
+          <span class="sr-only">Username or email</span>
+          <svg class="field-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="8" r="3.5"></circle>
+            <path d="M4.8 20c.4-4 3-6 7.2-6s6.8 2 7.2 6Z"></path>
+          </svg>
+          <input type="text" name="username" placeholder="Username or email" autocomplete="username" required>
+        </label>
+
+        <label class="field password-field">
+          <span class="sr-only">Password</span>
+          <svg class="field-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="5.5" y="10" width="13" height="10" rx="2"></rect>
+            <path d="M8.5 10V7a3.5 3.5 0 0 1 7 0v3"></path>
+            <path d="M12 14v2.2"></path>
+          </svg>
+          <input id="password" type="password" name="password" placeholder="Password" autocomplete="current-password" required>
+          <button class="visibility-toggle" type="button" aria-label="Show password" aria-pressed="false" id="toggle-password">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M2.5 12s3.3-6 9.5-6 9.5 6 9.5 6-3.3 6-9.5 6-9.5-6-9.5-6Z"></path>
+              <circle cx="12" cy="12" r="2.6"></circle>
+            </svg>
+          </button>
+        </label>
+
+        <button class="submit-button" type="submit">
+          <span>Log In</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg>
+        </button>
+
+        <div class="form-options">
+          <label class="remember-option">
+            <input type="checkbox" name="remember">
+            <span class="custom-checkbox" aria-hidden="true"></span>
+            <span>Remember me</span>
+          </label>
+          <a href="#" class="subtle-link" id="forgot-link">Forgot password?</a>
+        </div>
+
+        <p class="demo-notice" id="form-message" role="status" aria-live="polite">
+          Demo only — sign-in is not connected yet.
+        </p>
+      </form>
+
+      <footer class="card-footer">
+        <span>New around here?</span>
+        <a href="#" id="signup-link">Create an account</a>
+      </footer>
+    </section>
+
+    <p class="page-caption">A little space to settle in.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
